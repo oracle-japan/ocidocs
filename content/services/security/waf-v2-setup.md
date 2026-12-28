@@ -2,6 +2,9 @@
 lastmod: 2021-12-21
 title: "WAFポリシー 設定手順と動作確認"
 description: "本資料では、エッジポイントのWAF「エッジポリシー」の設定と動作確認の手順を紹介します。"
+
+draft: true
+
 aliases: "/services/security/edge%20service/using-wafv2/"
 tags:
   - スライドあり
